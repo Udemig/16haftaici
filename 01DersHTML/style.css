@@ -1,0 +1,138 @@
+/**{
+    visibility: hidden;
+    
+}
+
+body {
+    background-color: antiquewhite;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-image: url("react.jpg");
+}
+*/
+
+input {
+    background-color: rgb(100, 150, 200);
+    color: #3e3a5465;
+}
+
+.sinif1 {
+    border-radius: 20px;
+    font-size: 20pt;
+    /* display: none; */
+}
+
+#id1 {
+    background-color: red;
+    color: white;
+}
+
+p{
+    text-align: center;
+    text-indent: 50px;
+    font-size: 2em;
+    line-height: 150%;
+    font-style: italic;
+    font-weight: bold;
+    
+}
+
+a{
+    text-decoration: none;
+    text-transform: uppercase;
+    word-spacing: 20px;
+    letter-spacing: 5px;
+     position: fixed;
+     top: 50px;
+     left: 10px;
+     right: 20px;
+  
+}
+
+img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+a:hover{
+    background-color: red;
+    color: white;
+}
+
+select{
+    position: relative;
+    left: 20px;
+}
+
+a:active{
+    background-color: blue;
+    color: red;
+}
+
+ul{
+    list-style-type: lower-alpha;
+    border-style: dashed;
+    border-color: red;
+    border-width: 5px;
+    outline: 3px solid blue;
+    margin: 10px 20px 30px 40px;
+   
+}
+
+form{
+     padding: 10px 20px;
+     position: sticky;
+     top: 0;
+     z-index: 1;
+    
+}
+
+ul, a{
+    background-color: green;
+}
+
+div{
+    background-color: antiquewhite;
+    margin: 10px;
+    padding: 10px;
+    
+}
+
+.cocuk1{
+    background-color: red;
+    color: white;
+    float: left;
+}
+
+.cocuk2{
+    clear: both;
+    background-color: red;
+    color: white;
+   
+}
+
+.sinif3{
+   width: 300px;
+   margin-left: auto;
+   margin-right: auto;
+   opacity: 0.5;
+}
+
+@media (max-width: 600px){
+    .sinif3{ 
+        background-color: blue;
+        margin-top: 40px;
+    }
+    .cocuk2{
+        background-color: tomato;
+        font-size: 25px;
+    }
+}
+
+input[type="password"]{
+    color: red;
+    font-size: 30px;
+}

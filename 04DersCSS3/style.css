@@ -1,0 +1,58 @@
+*{
+    margin: 10px;
+    padding: 20px;
+    transition: all .2s;
+    color: white;
+}
+
+body{
+    background: url("https://unsplash.it/1000");
+    text-align: center;
+}
+
+div{
+ background-color: blue;
+ column-count: 3;
+ width: 200px;
+ height: 100px;
+ overflow: auto;
+
+
+}
+
+body{
+    background-color: white;
+}
+
+.div1:hover{
+
+    box-shadow: 5px 10px red;
+    text-shadow: 1px 1px red;
+    transform: translate(10px,20px);
+    transform: rotate(-90deg);
+    transform: scale(2,2);
+}
+
+.p1{
+    /*font-size: 300%;*/
+    color: white;
+    /*mix-blend-mode: exclusion;*/
+}
+
+.p1:hover{
+   animation: anim1 3s 3;
+   filter: opacity(50);
+}
+
+@keyframes anim1 {
+    from{
+        background-color: red;
+        font-size: 20px;
+        color: white;
+    }
+    to{
+        background-color: yellow;
+        font-size: 30px;
+        color: blue;
+    }
+}

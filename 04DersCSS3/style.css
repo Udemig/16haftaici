@@ -41,7 +41,6 @@ body{
 
 .p1:hover{
    animation: anim1 3s 3;
-   filter: opacity(50);
 }
 
 @keyframes anim1 {

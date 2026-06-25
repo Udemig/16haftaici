@@ -1,0 +1,112 @@
+.ana{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+}
+
+.cocuk{
+    background-color: antiquewhite;
+    color: blue;
+    padding: 10px;
+    margin: 10px;
+}
+
+.ana1{
+    display: flex;
+    direction: rtl;
+    justify-content: center;
+/* flex-direction: row-reverse; */
+
+}
+
+.ana2{
+    display: flex;
+    flex-direction: column-reverse;
+    height: 400px;
+}
+
+.ana3{
+    display: flex;
+    justify-content: space-around;
+}
+
+.ana4{
+    display: flex;
+    height: 200px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.ana4 .cocuk{
+    width: 100px;
+}
+
+:root{
+    --yukseklik: 200px;
+    --arkaplan: rgb(181, 234, 34);
+}
+
+.ana5{
+    display: flex;
+    height: var(--yukseklik);
+    align-items: center;
+    filter: blur(5px);
+    filter: drop-shadow(10px 20px 40px black);
+
+}
+
+.ana5 .cocuk1:nth-child(1){
+    background-color: yellow;
+}
+
+.ana5 .cocuk1:nth-child(2){
+    background-color: var(--arkaplan);
+    font-size: 20px;
+}
+
+.ana5 .cocuk1:nth-child(3){
+    align-self: flex-start;
+}
+
+.ana5 .cocuk1:nth-child(4){
+    align-self: flex-end;
+}
+
+.ana5 .cocuk1:nth-child(5){
+    align-self: flex-end;
+}
+
+.ana6{
+    display: grid;
+    grid-template-columns: 100px 20% auto 1fr;
+}
+
+.ana7{
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    row-gap: 30px;
+    grid-template-rows: 100px 40%;
+
+    transition: background-color 3s ease-in;
+}
+.ana7::before{
+    content: "merhaba";
+    background-color: blue !important;
+    height: 120px;
+    width: 120px;
+    margin-top: 20px;
+}
+
+.ana7:hover{
+    background-color: aqua;
+}
+
+.resim1{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+
+}

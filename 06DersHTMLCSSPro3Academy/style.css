@@ -236,6 +236,55 @@ body{
     flex-direction: column;
 }
 
+.call-to-action{
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)), url("images/banner2.jpg");
+    width: 80%;
+    margin: 100px auto;
+    border-radius: 10px;
+    padding: 100px 0;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.call-to-action h1{
+    color: white;
+    margin-bottom: 40px;
+}
+
+.footer{
+    width: 80%;
+    margin:  0 auto;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.footer h4{
+    margin: 20px 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footer-description{
+    width: 90%;
+    margin: 20px auto;
+}
+
+.icons i{
+    color: red;
+    margin:  0 13px;
+    cursor: pointer;
+    padding-bottom: 20px;
+}
+
+.copyright{
+    font-size: 12px;
+}
+
+.copyright span{
+    margin: 0 10px;
+    color: red;
+}
 
 @media (max-width: 700px) {
     .courses, .campuses, .educations-row, .testimonies-row{
@@ -253,5 +302,8 @@ body{
     }
     .text-box h1{
         font-size: 25px;
+    }
+    .call-to-action h1{
+        font-size: 20px;
     }
 }
